@@ -260,7 +260,7 @@
     "name": "Maxi",
     "nick": "",
     "status": "CONFIRMADO",
-    "paid": false,
+    "paid": true,
     "avatar": "avatars/mwjl1dmhinfhq-mwjl1dmh-px.png"
   },
   {
