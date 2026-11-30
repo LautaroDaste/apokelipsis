@@ -148,7 +148,7 @@
     "name": "Stanley",
     "nick": "",
     "status": "CONFIRMADO",
-    "paid": false,
+    "paid": true,
     "avatar": "avatars/mwisx1cb2wl1i-mwisx1cb.webp"
   },
   {
