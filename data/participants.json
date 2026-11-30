@@ -308,7 +308,7 @@
     "name": "Pipetas",
     "nick": "",
     "status": "CONFIRMADO",
-    "paid": false,
+    "paid": true,
     "avatar": "avatars/mwnuu109sbkl8-mwnuu109-px.png"
   }
 ]
