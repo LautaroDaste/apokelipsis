@@ -228,7 +228,7 @@
     "name": "Nat",
     "nick": "",
     "status": "CONFIRMADO",
-    "paid": false,
+    "paid": true,
     "avatar": "avatars/mwiy6gurtytk5-mwiy6gur.webp"
   },
   {
