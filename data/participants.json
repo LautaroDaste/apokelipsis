@@ -292,7 +292,7 @@
     "name": "Cele",
     "nick": "",
     "status": "CONFIRMADO",
-    "paid": false,
+    "paid": true,
     "avatar": "avatars/mwjml63kwlsqb-mwjml63k-px.png"
   },
   {
